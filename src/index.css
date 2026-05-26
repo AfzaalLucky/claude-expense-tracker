@@ -1,3 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg: #0b0d11;
+  --surface: #111318;
+  --surface-2: #181b22;
+  --surface-3: #1e2230;
+  --border: #232735;
+  --border-subtle: #171a24;
+  --text-1: #d8e0ef;
+  --text-2: #7a859e;
+  --text-3: #3d4760;
+  --accent: #c49a4e;
+  --accent-dim: rgba(196, 154, 78, 0.1);
+  --income: #3ecf8e;
+  --income-dim: rgba(62, 207, 142, 0.08);
+  --expense: #e05c72;
+  --expense-dim: rgba(224, 92, 114, 0.08);
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -5,7 +25,12 @@
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background-color: #ffffff;
-  color: #333;
+  background: var(--bg);
+  color: var(--text-1);
+  font-family: 'Outfit', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
